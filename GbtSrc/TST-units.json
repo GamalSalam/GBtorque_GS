@@ -1,0 +1,41 @@
+{
+  "units": [
+    {
+      "unitKey": "C-456",
+      "unitDesc": "C-456D-256-120",
+      "gbRating": 456000,
+      "structLoad": 25600,
+      "beam": 146,
+      "A": 155,
+      "P": 132,
+      "C": 111.07,
+      "I": 111,
+      "K": 175.6,
+      "crankType": "8495B",
+      "crankEffect": 324456,
+      "crankLength": 96,
+      "B_Unbal": 55
+    }
+  ],
+  "strokes": [
+    { "unitKey": "C-456", "strokeLength": 120, "R": 42 },
+    { "unitKey": "C-456", "strokeLength": 102, "R": 36 },
+    { "unitKey": "C-456", "strokeLength": 84, "R": 30 },
+    { "unitKey": "C-456", "strokeLength": 66, "R": 24 }
+  ],
+  "counterweights": [
+    { "cwType": "1RO", "weight": 2075, "armLength": 52 },
+    { "cwType": "2RO", "weight": 1708, "armLength": 48 },
+    { "cwType": "ORO", "weight": 3397, "armLength": 64 },
+    { "cwType": "OORO", "weight": 3894, "armLength": 64 },
+    { "cwType": "OOROL", "weight": 4989, "armLength": 66 },
+    { "cwType": "WMA30", "weight": 6620, "armLength": 55.5 },
+    { "cwType": "WMA30+WX05", "weight": 7740, "armLength": 55.5 },
+    { "cwType": "1RO+S", "weight": 2713, "armLength": 52 },
+    { "cwType": "2RO+S", "weight": 2320, "armLength": 48 },
+    { "cwType": "ORO+S", "weight": 4525, "armLength": 64 },
+    { "cwType": "OORO+S", "weight": 5022, "armLength": 64 },
+    { "cwType": "OOROL+S", "weight": 6434, "armLength": 66 },
+    { "cwType": "None", "weight": 0, "armLength": 0 }
+  ]
+}
